@@ -14,33 +14,40 @@
 
 
 
-1. [english-coach](01-tianmind-studio-english-coach-ko.md) — 원본 36 stars
-2. 
-2. [ai-tutor](02-CodeWithJV-ai-tutor-ko.md) — 원본 50 stars
-3. 
-3. [SimpleEnglish](03-AminBlg-SimpleEnglish-ko.md) — 원본 4,937 stars
-4. 
-4. [writing-craft-skill](04-vidanov-writing-craft-skill-ko.md) — 원본 5 stars
-5. 
-5. [writing-with-ai](05-andrewluxem-writing-with-ai-ko.md) — 원본 0 stars
-6. 
+**english-coach** — [한국어 문서](01-tianmind-studio-english-coach-ko.md) — 원본 36 stars
+
+
+
+**ai-tutor** — [한국어 문서](02-CodeWithJV-ai-tutor-ko.md) — 원본 50 stars
+
+
+
+**SimpleEnglish** — [한국어 문서](03-AminBlg-SimpleEnglish-ko.md) — 원본 4,937 stars
+
+
+
+**writing-craft-skill** — [한국어 문서](04-vidanov-writing-craft-skill-ko.md) — 원본 5 stars
+
+
+
+**writing-with-ai** — [한국어 문서](05-andrewluxem-writing-with-ai-ko.md) — 원본 0 stars
+
 
 
 ## 원칙
 
 
 
-- 원본 출처·저작권·라이선스 고지를 삭제하지 않습니다.
-- 
-- 학생 개인정보와 비공개 답안을 외부 AI 서비스에 넣지 않습니다.
-- 
-- 번역본의 설명은 원문 기능을 과장하지 않습니다.
-- 
-- 외부 게시·홍보 전에는 별도 검수를 거칩니다.
+원본 출처·저작권·라이선스 고지를 삭제하지 않습니다.
 
 
 
+학생 개인정보와 비공개 답안을 외부 AI 서비스에 넣지 않습니다.
 
 
 
+번역본의 설명은 원문 기능을 과장하지 않습니다.
 
+
+
+외부 게시·홍보 전에는 별도 검수를 거칩니다.
